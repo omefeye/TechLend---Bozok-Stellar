@@ -1,0 +1,13 @@
+{
+  "project": "TechLend",
+  "network": "testnet",
+  "description": "TechLend demo kiralama işlemi",
+  "transactionHash": "838a726bf46788a8053b49e34f9ae1144b93bf00e29a24a4884739d3919adfb0",
+  "ledger": 2344914,
+  "sender": "GDQT3MXOLYXBDVIBUFTWQ4CLXPOAWIXULVA5HSE36DAXYK33G2WHI3IA",
+  "receiver": "GDBRIHV4RIIVTPWFCVNIW3LX62DKX4SQDV5ZLTSR4FODQPIO23GCHLMA",
+  "amount": "10 XLM",
+  "memo": "TechLend:rental_demo",
+  "stellarExpertUrl": "https://stellar.expert/explorer/testnet/tx/838a726bf46788a8053b49e34f9ae1144b93bf00e29a24a4884739d3919adfb0",
+  "timestamp": "2026-05-02T14:21:59.971Z"
+}
